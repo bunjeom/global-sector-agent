@@ -1,13 +1,13 @@
 {
   "version": "2.0 (Top-Down Causal & Time-Aligned Architecture)",
-  "generated_at": "2026-11-28 13:39:55",
+  "generated_at": "2026-11-29 12:37:45",
   "time_horizon": {
     "anchor_date_t0": "2026-11-27",
     "lookback_short_20d": "2026-10-30 ~ 2026-11-27 (20영업일, 단기 모멘텀·수급 관측)",
     "lookback_mid_60d": "2026-08-31 ~ 2026-11-27 (60영업일, 중기 추세 관측)",
     "lookback_flow": "최근 5영업일 평균 거래대금 vs 직전 20영업일 평균 거래대금",
     "lookback_fundamental": "최근 확정 연간/분기자료 (TTM ROE, PBR, 부채비율)",
-    "target_holding_period": "향후 20영업일 (1개월 스윙/포지션, 차기 리밸런싱 예정일: 2026-12-26)"
+    "target_holding_period": "향후 20영업일 (1개월 스윙/포지션, 차기 리밸런싱 예정일: 2026-12-27)"
   },
   "macro_regime": {
     "regime_name": "고금리·강달러 경계 국면 (Selective Barbell Regime)",
@@ -50,7 +50,7 @@
     },
     {
       "지표": "원/달러 환율",
-      "표기": "[1,333.90원 | 2026-11-28 | FDR]"
+      "표기": "[1,333.90원 | 2026-11-29 | FDR]"
     }
   ],
   "kospi_summary": {
@@ -270,8 +270,8 @@
       "strategy_type": "모멘텀 추종 (Trend-Following)",
       "exit_rule": "목표 +15% / 손절 -7% (또는 20영업일 도래)",
       "loop_info": "20일 탐색(Loop 1)",
-      "catalyst": "[모멘텀 추종] 20일 수익률(15.32%)·ROE(32.4%) 우위 및 '삼양식품, 해외 판매가 이끈 분기 최대 실적…중국 ...' 촉매 결합",
-      "quote": "삼양식품, 해외 판매가 이끈 분기 최대 실적…중국 이어 베트남에 공장 - 리버티코리아포스트",
+      "catalyst": "[모멘텀 추종] 20일 수익률(15.32%)·ROE(32.4%) 우위 및 '삼양식품, 3분기 해외 시장의 힘…또 분기 최대 실...' 촉매 결합",
+      "quote": "삼양식품, 3분기 해외 시장의 힘…또 분기 최대 실적(종합) - 연합인포맥스",
       "qa_pass": true
     },
     {
@@ -494,8 +494,8 @@
       "strategy_type": "모멘텀 추종 (Trend-Following)",
       "exit_rule": "목표 +15% / 손절 -7% (또는 20영업일 도래)",
       "loop_info": "20일 탐색(Loop 1)",
-      "catalyst": "[모멘텀 추종] 20일 수익률(21.17%)·ROE(16.5%) 우위 및 'Regeneron (REGN) Stock May S...' 촉매 결합",
-      "quote": "Regeneron (REGN) Stock May Still Look Reasonable Despite Livsayis Approval - Simply Wall St",
+      "catalyst": "[모멘텀 추종] 20일 수익률(21.17%)·ROE(16.5%) 우위 및 'Regeneron (REGN) Stock Looks...' 촉매 결합",
+      "quote": "Regeneron (REGN) Stock Looks At A Discount To Earnings - Yahoo Finance",
       "qa_pass": true
     },
     {
@@ -559,7 +559,7 @@
       "exit_rule": "목표 +12% / 손절 -5% (또는 PBR 리레이팅 달성)",
       "loop_info": "20일 탐색(Loop 1)",
       "catalyst": "[가치 평균회귀] 단기 조정(-3.12%)에도 ROE(30.5%)·PBR(6.8배) 저평가 매력 보유",
-      "quote": "Alphabet sinks 10% as it holds 2026 capex unchanged, expects significant increase in 2027 - CNBC",
+      "quote": "Is Google Services Still the Prime Earnings Engine for Alphabet Stock? - Yahoo Finance",
       "qa_pass": true
     },
     {
@@ -591,7 +591,7 @@
       "exit_rule": "목표 +12% / 손절 -5% (또는 PBR 리레이팅 달성)",
       "loop_info": "20일 탐색(Loop 1)",
       "catalyst": "[가치 평균회귀] 단기 조정(2.76%)에도 ROE(135.0%)·PBR(45.0배) 저평가 매력 보유",
-      "quote": "Apple to report Q4 earnings Monday, with iPhone 18 sales in the spotlight - Yahoo Finance",
+      "quote": "Here’s How Much Traders Expect Apple Stock to Move After Earnings - Investopedia",
       "qa_pass": true
     }
   ],
@@ -607,7 +607,7 @@
         "TSM"
       ],
       "period": "+1y",
-      "as_of": "2026-11-27",
+      "as_of": "2026-11-28",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": 0.00128,
       "rev_90d": 0.14862,
@@ -624,7 +624,7 @@
         "PANW"
       ],
       "period": "+1y",
-      "as_of": "2026-11-27",
+      "as_of": "2026-11-28",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": 0.00116,
       "rev_90d": 0.00099,
@@ -641,7 +641,7 @@
         "VST"
       ],
       "period": "+1y",
-      "as_of": "2026-11-27",
+      "as_of": "2026-11-28",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": 0.01209,
       "rev_90d": 0.02862,
@@ -658,7 +658,7 @@
         "RTX"
       ],
       "period": "+1y",
-      "as_of": "2026-11-27",
+      "as_of": "2026-11-28",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": 0.00457,
       "rev_90d": 0.01859,
@@ -674,7 +674,7 @@
         "VRTX"
       ],
       "period": "+1y",
-      "as_of": "2026-11-27",
+      "as_of": "2026-11-28",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": 0.02392,
       "rev_90d": 0.02657,
@@ -689,7 +689,7 @@
         "NVDA"
       ],
       "period": "+1y",
-      "as_of": "2026-11-27",
+      "as_of": "2026-11-28",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": 0.02217,
       "rev_90d": 0.02777,
@@ -704,7 +704,7 @@
         "NFLX"
       ],
       "period": "+1y",
-      "as_of": "2026-11-27",
+      "as_of": "2026-11-28",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": -0.00556,
       "rev_90d": -0.00433,
@@ -720,7 +720,7 @@
         "V"
       ],
       "period": "+1y",
-      "as_of": "2026-11-27",
+      "as_of": "2026-11-28",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": 0.00412,
       "rev_90d": 0.01888,
@@ -736,7 +736,7 @@
         "UNH"
       ],
       "period": "+1y",
-      "as_of": "2026-11-27",
+      "as_of": "2026-11-28",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": 0.00364,
       "rev_90d": 0.02101,
@@ -751,9 +751,9 @@
         "TSLA"
       ],
       "period": "+1y",
-      "as_of": "2026-11-27",
+      "as_of": "2026-11-28",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
-      "rev_30d": -0.00621,
+      "rev_30d": 0.00211,
       "rev_90d": -0.02187,
       "reason": null
     },
@@ -766,7 +766,7 @@
         "UNP"
       ],
       "period": "+1y",
-      "as_of": "2026-11-27",
+      "as_of": "2026-11-28",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": 0.00642,
       "rev_90d": -0.00465,
@@ -781,7 +781,7 @@
         "XOM"
       ],
       "period": "+1y",
-      "as_of": "2026-11-27",
+      "as_of": "2026-11-28",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": 0.05262,
       "rev_90d": 0.17434,
@@ -796,7 +796,7 @@
         "SO"
       ],
       "period": "+1y",
-      "as_of": "2026-11-27",
+      "as_of": "2026-11-28",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": -0.00015,
       "rev_90d": -0.00055,
@@ -811,7 +811,7 @@
         "SHW"
       ],
       "period": "+1y",
-      "as_of": "2026-11-27",
+      "as_of": "2026-11-28",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": -0.02433,
       "rev_90d": 0.00119,
@@ -826,7 +826,7 @@
         "WMT"
       ],
       "period": "+1y",
-      "as_of": "2026-11-27",
+      "as_of": "2026-11-28",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": 0.00126,
       "rev_90d": 0.00372,
@@ -841,7 +841,7 @@
         "PLD"
       ],
       "period": "+1y",
-      "as_of": "2026-11-27",
+      "as_of": "2026-11-28",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": 0.08075,
       "rev_90d": 0.05878,
