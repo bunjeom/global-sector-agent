@@ -1,13 +1,13 @@
 {
   "version": "2.0 (Top-Down Causal & Time-Aligned Architecture)",
-  "generated_at": "2026-12-05 13:11:37",
+  "generated_at": "2026-12-06 12:47:02",
   "time_horizon": {
     "anchor_date_t0": "2026-12-04",
     "lookback_short_20d": "2026-11-06 ~ 2026-12-04 (20영업일, 단기 모멘텀·수급 관측)",
     "lookback_mid_60d": "2026-09-07 ~ 2026-12-04 (60영업일, 중기 추세 관측)",
     "lookback_flow": "최근 5영업일 평균 거래대금 vs 직전 20영업일 평균 거래대금",
     "lookback_fundamental": "최근 확정 연간/분기자료 (TTM ROE, PBR, 부채비율)",
-    "target_holding_period": "향후 20영업일 (1개월 스윙/포지션, 차기 리밸런싱 예정일: 2027-01-02)"
+    "target_holding_period": "향후 20영업일 (1개월 스윙/포지션, 차기 리밸런싱 예정일: 2027-01-03)"
   },
   "macro_regime": {
     "regime_name": "고금리·강달러 경계 국면 (Selective Barbell Regime)",
@@ -50,7 +50,7 @@
     },
     {
       "지표": "원/달러 환율",
-      "표기": "[1,322.70원 | 2026-12-05 | FDR]"
+      "표기": "[1,322.70원 | 2026-12-06 | FDR]"
     }
   ],
   "kospi_summary": {
@@ -462,8 +462,8 @@
       "strategy_type": "모멘텀 추종 (Trend-Following)",
       "exit_rule": "목표 +15% / 손절 -7% (또는 20영업일 도래)",
       "loop_info": "20일 탐색(Loop 1)",
-      "catalyst": "[모멘텀 추종] 20일 수익률(4.39%)·ROE(24.5%) 우위 및 'Gilead Sciences (GILD) Raise...' 촉매 결합",
-      "quote": "Gilead Sciences (GILD) Raised Guidance, Is The Stock Already Fully Valued? - Yahoo Finance",
+      "catalyst": "[모멘텀 추종] 20일 수익률(4.39%)·ROE(24.5%) 우위 및 'Gilead Sciences, Inc. (GILD)...' 촉매 결합",
+      "quote": "Gilead Sciences, Inc. (GILD) Stock Price, News, Quote & History - Yahoo! Finance Canada",
       "qa_pass": true
     },
     {
@@ -494,8 +494,8 @@
       "strategy_type": "모멘텀 추종 (Trend-Following)",
       "exit_rule": "목표 +15% / 손절 -7% (또는 20영업일 도래)",
       "loop_info": "20일 탐색(Loop 1)",
-      "catalyst": "[모멘텀 추종] 20일 수익률(12.84%)·ROE(16.5%) 우위 및 'Regeneron Pharmaceuticals Ri...' 촉매 결합",
-      "quote": "Regeneron Pharmaceuticals Rises on Strong Q3 Earnings and Institutional Buying - FXEmpire",
+      "catalyst": "[모멘텀 추종] 20일 수익률(12.84%)·ROE(16.5%) 우위 및 'Is Regeneron Pharmaceuticals...' 촉매 결합",
+      "quote": "Is Regeneron Pharmaceuticals (REGN) Fully Valued Following Record Dupixent Sales And CRISPR Progress? - Yahoo Finance",
       "qa_pass": true
     },
     {
@@ -527,7 +527,7 @@
       "exit_rule": "목표 +12% / 손절 -5% (또는 PBR 리레이팅 달성)",
       "loop_info": "20일 탐색(Loop 1)",
       "catalyst": "[가치 평균회귀] 단기 조정(-23.56%)에도 ROE(65.0%)·PBR(38.0배) 저평가 매력 보유",
-      "quote": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer - CNBC",
+      "quote": "META_TITLE_QUOTE - Yahoo Finance",
       "qa_pass": true
     },
     {
@@ -559,7 +559,7 @@
       "exit_rule": "목표 +12% / 손절 -5% (또는 PBR 리레이팅 달성)",
       "loop_info": "20일 탐색(Loop 1)",
       "catalyst": "[가치 평균회귀] 단기 조정(6.1%)에도 ROE(42.0%)·PBR(11.8배) 저평가 매력 보유",
-      "quote": "3 Semiconductor Stocks Riding TSMC Arizona Spending Including Lam Research Stock - Yahoo Finance",
+      "quote": "Why Lam Research (LRCX) is Poised to Beat Earnings Estimates Again - Yahoo Finance",
       "qa_pass": true
     },
     {
@@ -591,7 +591,7 @@
       "exit_rule": "목표 +12% / 손절 -5% (또는 PBR 리레이팅 달성)",
       "loop_info": "20일 탐색(Loop 1)",
       "catalyst": "[가치 평균회귀] 단기 조정(12.21%)에도 ROE(75.0%)·PBR(26.0배) 저평가 매력 보유",
-      "quote": "Here’s Why KLA Corporation (KLAC) is a Beaten-Down Semiconductor Stock With Strong Growth Prospects - Yahoo Finance",
+      "quote": "KLA Corporation Stock: Is KLAC Outperforming the Technology Sector? - Yahoo Finance",
       "qa_pass": true
     }
   ],
@@ -607,7 +607,7 @@
         "TSM"
       ],
       "period": "+1y",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-05",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": 0.00128,
       "rev_90d": 0.14856,
@@ -624,7 +624,7 @@
         "PANW"
       ],
       "period": "+1y",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-05",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": 0.00484,
       "rev_90d": 0.00705,
@@ -641,10 +641,10 @@
         "VST"
       ],
       "period": "+1y",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-05",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
-      "rev_30d": 0.01291,
-      "rev_90d": 0.02649,
+      "rev_30d": 0.0048,
+      "rev_90d": 0.02615,
       "reason": null
     },
     "ITA": {
@@ -658,7 +658,7 @@
         "RTX"
       ],
       "period": "+1y",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-05",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": 0.00457,
       "rev_90d": 0.01859,
@@ -674,9 +674,9 @@
         "VRTX"
       ],
       "period": "+1y",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-05",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
-      "rev_30d": 0.00766,
+      "rev_30d": 0.0012,
       "rev_90d": 0.02737,
       "reason": null
     },
@@ -689,7 +689,7 @@
         "NVDA"
       ],
       "period": "+1y",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-05",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": 0.00348,
       "rev_90d": 0.02928,
@@ -704,7 +704,7 @@
         "NFLX"
       ],
       "period": "+1y",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-05",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": -0.00379,
       "rev_90d": -0.00335,
@@ -720,7 +720,7 @@
         "V"
       ],
       "period": "+1y",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-05",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": 0.00226,
       "rev_90d": 0.02012,
@@ -736,7 +736,7 @@
         "UNH"
       ],
       "period": "+1y",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-05",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": 0.00518,
       "rev_90d": 0.02119,
@@ -751,7 +751,7 @@
         "TSLA"
       ],
       "period": "+1y",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-05",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": -0.00213,
       "rev_90d": -0.02203,
@@ -766,7 +766,7 @@
         "UNP"
       ],
       "period": "+1y",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-05",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": 0.00055,
       "rev_90d": -0.0067,
@@ -781,7 +781,7 @@
         "XOM"
       ],
       "period": "+1y",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-05",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": 0.05262,
       "rev_90d": 0.17434,
@@ -796,7 +796,7 @@
         "SO"
       ],
       "period": "+1y",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-05",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": 0.00093,
       "rev_90d": 0.00053,
@@ -811,7 +811,7 @@
         "SHW"
       ],
       "period": "+1y",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-05",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": -0.02137,
       "rev_90d": 0.00229,
@@ -826,7 +826,7 @@
         "WMT"
       ],
       "period": "+1y",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-05",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": 0.00305,
       "rev_90d": 0.00512,
@@ -841,7 +841,7 @@
         "PLD"
       ],
       "period": "+1y",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-05",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": 0.08075,
       "rev_90d": 0.05878,
