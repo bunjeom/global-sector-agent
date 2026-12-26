@@ -1,13 +1,13 @@
 {
   "version": "2.0 (Top-Down Causal & Time-Aligned Architecture)",
-  "generated_at": "2026-12-25 11:58:07",
+  "generated_at": "2026-12-26 11:51:52",
   "time_horizon": {
     "anchor_date_t0": "2026-12-24",
     "lookback_short_20d": "2026-11-26 ~ 2026-12-24 (20영업일, 단기 모멘텀·수급 관측)",
     "lookback_mid_60d": "2026-09-29 ~ 2026-12-24 (60영업일, 중기 추세 관측)",
     "lookback_flow": "최근 5영업일 평균 거래대금 vs 직전 20영업일 평균 거래대금",
     "lookback_fundamental": "최근 확정 연간/분기자료 (TTM ROE, PBR, 부채비율)",
-    "target_holding_period": "향후 20영업일 (1개월 스윙/포지션, 차기 리밸런싱 예정일: 2027-01-22)"
+    "target_holding_period": "향후 20영업일 (1개월 스윙/포지션, 차기 리밸런싱 예정일: 2027-01-23)"
   },
   "macro_regime": {
     "regime_name": "고금리·강달러 경계 국면 (Selective Barbell Regime)",
@@ -15,7 +15,7 @@
     "cold_allocation_pct": 40,
     "per_hot_stock_weight_pct": 20.0,
     "per_cold_stock_weight_pct": 13.3,
-    "rationale": "미국채 10년물(5.02%) 및 원/달러 환율(1,333.6원)이 높은 수준을 유지하여 지수 전반의 밸류에이션 확장보다 확실한 실적 주도주(🔥주목 섹터 60% 배분)와 극단적 저평가 우량주(❄️소외 섹터 40% 배분)를 결합하는 바벨(Barbell) 전략 채택"
+    "rationale": "미국채 10년물(5.02%) 및 원/달러 환율(nan원)이 높은 수준을 유지하여 지수 전반의 밸류에이션 확장보다 확실한 실적 주도주(🔥주목 섹터 60% 배분)와 극단적 저평가 우량주(❄️소외 섹터 40% 배분)를 결합하는 바벨(Barbell) 전략 채택"
   },
   "executive_conclusion": {
     "headline": "[2026-12-24 기준 | 향후 20영업일 포트폴리오 결론] 고금리·강달러 경계 국면 (Selective Barbell Regime)에 대응하여 모멘텀 주도주(60%)와 구조적 흑자 저평가주(40%) 바벨 포트폴리오 구축",
@@ -50,7 +50,7 @@
     },
     {
       "지표": "원/달러 환율",
-      "표기": "[1,333.56원 | 2026-12-25 | FDR]"
+      "표기": "[nan원 | 2026-12-25 | FDR]"
     }
   ],
   "kospi_summary": {
@@ -462,8 +462,8 @@
       "strategy_type": "모멘텀 추종 (Trend-Following)",
       "exit_rule": "목표 +15% / 손절 -7% (또는 20영업일 도래)",
       "loop_info": "20일 탐색(Loop 1)",
-      "catalyst": "[모멘텀 추종] 20일 수익률(2.6%)·ROE(15.8%) 우위 및 'Intuitive Surgical (ISRG) Q3...' 촉매 결합",
-      "quote": "Intuitive Surgical (ISRG) Q3 2026 Earnings Call Transcript - The Motley Fool",
+      "catalyst": "[모멘텀 추종] 20일 수익률(2.6%)·ROE(15.8%) 우위 및 'Intuitive Surgical (ISRG), W...' 촉매 결합",
+      "quote": "Intuitive Surgical (ISRG), Why Is It Drawing Fresh Attention Now? - Yahoo Finance",
       "qa_pass": true
     },
     {
@@ -527,7 +527,7 @@
       "exit_rule": "목표 +12% / 손절 -5% (또는 PBR 리레이팅 달성)",
       "loop_info": "20일 탐색(Loop 1)",
       "catalyst": "[가치 평균회귀] 단기 조정(-3.22%)에도 ROE(42.0%)·PBR(11.8배) 저평가 매력 보유",
-      "quote": "Lam Research (LRCX) Stock Slides as Market Rises: Facts to Know Before You Trade - Yahoo Finance",
+      "quote": "Buy the Dip? Lam Research Is 59% Off Its High at 15 Times Forward Earnings - 24/7 Wall St.",
       "qa_pass": true
     },
     {
@@ -591,7 +591,7 @@
       "exit_rule": "목표 +12% / 손절 -5% (또는 PBR 리레이팅 달성)",
       "loop_info": "20일 탐색(Loop 1)",
       "catalyst": "[가치 평균회귀] 단기 조정(-5.0%)에도 ROE(65.0%)·PBR(38.0배) 저평가 매력 보유",
-      "quote": "NVIDIA Corporation (NVDA): Underweight Position Weighed on Relative Returns - Yahoo Finance",
+      "quote": "META_TITLE_QUOTE - Yahoo Finance",
       "qa_pass": true
     }
   ],
@@ -607,7 +607,7 @@
         "TSM"
       ],
       "period": "+1y",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": 0.00083,
       "rev_90d": 0.06869,
@@ -624,10 +624,10 @@
         "PANW"
       ],
       "period": "+1y",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
-      "rev_30d": 0.0055,
-      "rev_90d": 0.00614,
+      "rev_30d": 0.00441,
+      "rev_90d": 0.00603,
       "reason": null
     },
     "GRID": {
@@ -641,7 +641,7 @@
         "VST"
       ],
       "period": "+1y",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": -0.0,
       "rev_90d": 0.01404,
@@ -658,7 +658,7 @@
         "RTX"
       ],
       "period": "+1y",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": -0.0011,
       "rev_90d": 0.0147,
@@ -674,7 +674,7 @@
         "VRTX"
       ],
       "period": "+1y",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": 0.00165,
       "rev_90d": 0.02785,
@@ -689,7 +689,7 @@
         "NVDA"
       ],
       "period": "+1y",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": 6e-05,
       "rev_90d": 0.02895,
@@ -704,10 +704,10 @@
         "NFLX"
       ],
       "period": "+1y",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
-      "rev_30d": -0.00202,
-      "rev_90d": -0.0043,
+      "rev_30d": -0.00147,
+      "rev_90d": -0.00905,
       "reason": null
     },
     "XLF": {
@@ -720,7 +720,7 @@
         "V"
       ],
       "period": "+1y",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": 0.00088,
       "rev_90d": 0.01858,
@@ -736,7 +736,7 @@
         "UNH"
       ],
       "period": "+1y",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": 0.00071,
       "rev_90d": 0.02163,
@@ -751,7 +751,7 @@
         "TSLA"
       ],
       "period": "+1y",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": 0.0005,
       "rev_90d": -0.02319,
@@ -766,7 +766,7 @@
         "UNP"
       ],
       "period": "+1y",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": 0.00039,
       "rev_90d": -0.00579,
@@ -781,7 +781,7 @@
         "XOM"
       ],
       "period": "+1y",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": -0.02386,
       "rev_90d": 0.13267,
@@ -796,7 +796,7 @@
         "SO"
       ],
       "period": "+1y",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": 0.00147,
       "rev_90d": 0.00085,
@@ -811,7 +811,7 @@
         "SHW"
       ],
       "period": "+1y",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": -0.00283,
       "rev_90d": -0.01864,
@@ -826,7 +826,7 @@
         "WMT"
       ],
       "period": "+1y",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": 0.00017,
       "rev_90d": 0.0019,
@@ -841,7 +841,7 @@
         "PLD"
       ],
       "period": "+1y",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": -0.00154,
       "rev_90d": 0.05727,
