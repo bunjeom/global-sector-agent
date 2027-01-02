@@ -1,13 +1,13 @@
 {
   "version": "2.0 (Top-Down Causal & Time-Aligned Architecture)",
-  "generated_at": "2027-01-01 12:40:39",
+  "generated_at": "2027-01-02 12:15:19",
   "time_horizon": {
     "anchor_date_t0": "2026-12-30",
     "lookback_short_20d": "2026-12-01 ~ 2026-12-30 (20영업일, 단기 모멘텀·수급 관측)",
     "lookback_mid_60d": "2026-10-02 ~ 2026-12-30 (60영업일, 중기 추세 관측)",
     "lookback_flow": "최근 5영업일 평균 거래대금 vs 직전 20영업일 평균 거래대금",
     "lookback_fundamental": "최근 확정 연간/분기자료 (TTM ROE, PBR, 부채비율)",
-    "target_holding_period": "향후 20영업일 (1개월 스윙/포지션, 차기 리밸런싱 예정일: 2027-01-29)"
+    "target_holding_period": "향후 20영업일 (1개월 스윙/포지션, 차기 리밸런싱 예정일: 2027-01-30)"
   },
   "macro_regime": {
     "regime_name": "고금리·강달러 경계 국면 (Selective Barbell Regime)",
@@ -15,7 +15,7 @@
     "cold_allocation_pct": 40,
     "per_hot_stock_weight_pct": 20.0,
     "per_cold_stock_weight_pct": 13.3,
-    "rationale": "미국채 10년물(5.06%) 및 원/달러 환율(1,326.8원)이 높은 수준을 유지하여 지수 전반의 밸류에이션 확장보다 확실한 실적 주도주(🔥주목 섹터 60% 배분)와 극단적 저평가 우량주(❄️소외 섹터 40% 배분)를 결합하는 바벨(Barbell) 전략 채택"
+    "rationale": "미국채 10년물(5.06%) 및 원/달러 환율(nan원)이 높은 수준을 유지하여 지수 전반의 밸류에이션 확장보다 확실한 실적 주도주(🔥주목 섹터 60% 배분)와 극단적 저평가 우량주(❄️소외 섹터 40% 배분)를 결합하는 바벨(Barbell) 전략 채택"
   },
   "executive_conclusion": {
     "headline": "[2026-12-30 기준 | 향후 20영업일 포트폴리오 결론] 고금리·강달러 경계 국면 (Selective Barbell Regime)에 대응하여 모멘텀 주도주(60%)와 구조적 흑자 저평가주(40%) 바벨 포트폴리오 구축",
@@ -50,7 +50,7 @@
     },
     {
       "지표": "원/달러 환율",
-      "표기": "[1,326.80원 | 2027-01-01 | FDR]"
+      "표기": "[nan원 | 2027-01-01 | FDR]"
     }
   ],
   "kospi_summary": {
@@ -430,8 +430,8 @@
       "strategy_type": "모멘텀 추종 (Trend-Following)",
       "exit_rule": "목표 +15% / 손절 -7% (또는 20영업일 도래)",
       "loop_info": "20일 탐색(Loop 1)",
-      "catalyst": "[모멘텀 추종] 20일 수익률(2.82%)·ROE(16.5%) 우위 및 'Regeneron (REGN) Earnings Ex...' 촉매 결합",
-      "quote": "Regeneron (REGN) Earnings Expected to Grow: What to Know Ahead of Next Week's Release - Yahoo Finance",
+      "catalyst": "[모멘텀 추종] 20일 수익률(2.82%)·ROE(16.5%) 우위 및 'Regeneron (REGN) Q3 Earnings...' 촉매 결합",
+      "quote": "Regeneron (REGN) Q3 Earnings and Revenues Beat Estimates - Yahoo Finance",
       "qa_pass": true
     },
     {
@@ -494,8 +494,8 @@
       "strategy_type": "모멘텀 추종 (Trend-Following)",
       "exit_rule": "목표 +15% / 손절 -7% (또는 20영업일 도래)",
       "loop_info": "20일 탐색(Loop 1)",
-      "catalyst": "[모멘텀 추종] 20일 수익률(2.37%)·ROE(15.8%) 우위 및 'Why Intuitive Surgical, Inc....' 촉매 결합",
-      "quote": "Why Intuitive Surgical, Inc. (ISRG) is a Top Momentum Stock for the Long-Term - Nasdaq",
+      "catalyst": "[모멘텀 추종] 20일 수익률(2.37%)·ROE(15.8%) 우위 및 'Intuitive Surgical (ISRG) St...' 촉매 결합",
+      "quote": "Intuitive Surgical (ISRG) Stock Looks Reasonable After Its 33% Three Year Run - Yahoo Finance",
       "qa_pass": true
     },
     {
@@ -559,7 +559,7 @@
       "exit_rule": "목표 +12% / 손절 -5% (또는 PBR 리레이팅 달성)",
       "loop_info": "20일 탐색(Loop 1)",
       "catalyst": "[가치 평균회귀] 단기 조정(-11.12%)에도 ROE(65.0%)·PBR(38.0배) 저평가 매력 보유",
-      "quote": "META_TITLE_QUOTE - Yahoo Finance",
+      "quote": "Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027 - The Motley Fool",
       "qa_pass": true
     },
     {
@@ -591,7 +591,7 @@
       "exit_rule": "목표 +12% / 손절 -5% (또는 PBR 리레이팅 달성)",
       "loop_info": "20일 탐색(Loop 1)",
       "catalyst": "[가치 평균회귀] 단기 조정(-8.66%)에도 ROE(75.0%)·PBR(26.0배) 저평가 매력 보유",
-      "quote": "KLA Corporation Is Cheap Only If You Forget About Taiwan (NASDAQ:KLAC) - Seeking Alpha",
+      "quote": "KLA Corp. Is A Fantastic Business That's Also A Time Machine (NASDAQ:KLAC) - Seeking Alpha",
       "qa_pass": true
     }
   ],
@@ -607,7 +607,7 @@
         "TSM"
       ],
       "period": "+1y",
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-01",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": 0.00356,
       "rev_90d": 0.06109,
@@ -624,7 +624,7 @@
         "PANW"
       ],
       "period": "+1y",
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-01",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": 0.00441,
       "rev_90d": 0.00603,
@@ -641,9 +641,9 @@
         "VST"
       ],
       "period": "+1y",
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-01",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
-      "rev_30d": -0.0,
+      "rev_30d": -0.00068,
       "rev_90d": 0.01115,
       "reason": null
     },
@@ -658,7 +658,7 @@
         "RTX"
       ],
       "period": "+1y",
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-01",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": -0.00149,
       "rev_90d": 0.0147,
@@ -674,7 +674,7 @@
         "VRTX"
       ],
       "period": "+1y",
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-01",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": 0.00214,
       "rev_90d": 0.02785,
@@ -689,7 +689,7 @@
         "NVDA"
       ],
       "period": "+1y",
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-01",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": 6e-05,
       "rev_90d": 0.02529,
@@ -704,7 +704,7 @@
         "NFLX"
       ],
       "period": "+1y",
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-01",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": -0.00147,
       "rev_90d": -0.00905,
@@ -720,7 +720,7 @@
         "V"
       ],
       "period": "+1y",
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-01",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": 0.00111,
       "rev_90d": 0.02539,
@@ -736,7 +736,7 @@
         "UNH"
       ],
       "period": "+1y",
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-01",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": -0.00132,
       "rev_90d": 0.02163,
@@ -751,7 +751,7 @@
         "TSLA"
       ],
       "period": "+1y",
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-01",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": -0.00415,
       "rev_90d": -0.02319,
@@ -766,7 +766,7 @@
         "UNP"
       ],
       "period": "+1y",
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-01",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": 0.00039,
       "rev_90d": -0.00579,
@@ -781,7 +781,7 @@
         "XOM"
       ],
       "period": "+1y",
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-01",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": -0.0162,
       "rev_90d": 0.11675,
@@ -796,7 +796,7 @@
         "SO"
       ],
       "period": "+1y",
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-01",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": 0.00147,
       "rev_90d": 0.00085,
@@ -811,7 +811,7 @@
         "SHW"
       ],
       "period": "+1y",
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-01",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": -0.00479,
       "rev_90d": -0.01864,
@@ -826,7 +826,7 @@
         "WMT"
       ],
       "period": "+1y",
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-01",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": 0.00017,
       "rev_90d": -0.00087,
@@ -841,7 +841,7 @@
         "PLD"
       ],
       "period": "+1y",
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-01",
       "source": "yfinance eps_trend (애널리스트 컨센서스)",
       "rev_30d": -0.00154,
       "rev_90d": 0.05727,
